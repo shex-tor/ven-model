@@ -1,0 +1,14 @@
+# Venaura Model — Railway deployment
+# CPU-only PyTorch (smaller install, Railway doesn't have GPU on free tier)
+torch==2.1.0+cpu
+torchvision==0.16.0+cpu
+torchaudio==2.1.0+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Server
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Utilities
+tqdm>=4.66.0
+numpy>=1.24.0
